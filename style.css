@@ -1,0 +1,209 @@
+*{
+    Margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+.logo{
+    margin-left: 5px;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: "Asimovian", sans-serif;
+    color: whitesmoke;
+    font-weight: 1200;
+}
+.links{
+    list-style: none;
+    display: inline;
+    margin: 0px 40px;
+    font-family: "Anton", sans-serif;
+    text-decoration: none;
+    color:whitesmoke;
+    font-weight: 600;
+}
+.links:hover{
+    text-decoration: wavy;
+    color: black;
+}
+.navbar{
+    display: flex;
+    gap: 30px;
+}
+#hero{
+    background-image: url('https://www.outdoorsy.com/wp-content/uploads/2019/06/image6-16.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: whitesmoke;
+    text-align: center;
+}
+.mainhead {
+    font-size: 60px;
+    font-family: "Oswald", sans-serif;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+  }
+.homecontents{
+    margin-top: 680px;
+    color: whitesmoke;
+    font-family: "Oswald", sans-serif;
+    font-size: 50px;
+}
+#about{
+    display: flex;
+    margin-top: 30px;
+    gap: 130px;
+    justify-content: center;
+}
+.aboutcontent{
+    padding-top: 60px;
+    width: 40%;
+}
+.subheading{
+    font-family: "Anton", sans-serif;
+    color: lightgray;
+    font-size: 70px;
+}
+.psection{
+    font-size: 20px;
+    font-family: "Quicksand", sans-serif;
+}
+.blog1{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    padding-left: 100px;
+    padding-top: 10px;
+}
+.blog2{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding-left: 100px;
+    padding-top: 10px;
+    padding-right: 120px;
+}
+.blogsection1 {
+    width: 40%;
+}
+.blogsection3{
+    width: 60%;
+}
+.blogsection4{
+    gap: 40px;
+}
+.blogno{
+    font-family: "Anton", sans-serif;
+}
+.blogheading{
+    color: lightgray;
+    font-family: "Anton", sans-serif;
+    font-size: 50px;
+}
+#gallery{
+    margin-left: 120px;
+    margin-right: 120px;
+    padding-bottom: 30px;
+}
+.sectionhead{
+    text-align: center;
+}
+.imgsection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+#contact {
+    position: relative;
+    background-image: url('https://images.squarespace-cdn.com/content/v1/5da0b708cf23393c2aa2a5ef/686716b7-1a5d-4c0c-8812-b3f6f1773e29/218325688_1403685860030331_6562942827105967623_n.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    text-align: center;
+}
+.iconcollections {
+    position: relative;
+    z-index: 2;
+}
+.socialicons i {
+    font-size: 30px;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+.socialicons i:hover {
+    color: #ffcc00;
+}
+html {
+    scroll-behavior: smooth;
+}
+img {
+    border-radius: 10px;
+}
+@media (max-width: 992px) {
+    .mainhead { font-size: 45px; }
+    .subheading { font-size: 40px; }
+  }
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      padding: 15px 20px;
+    }
+    .navbar {
+      flex-direction: column;
+      justify-content: center;
+      gap: 15px;
+    }
+    .mainhead { font-size: 35px; }
+    .subheading { font-size: 32px; }
+  }
+  @media (max-width: 480px) {
+    .mainhead { font-size: 28px; }
+    .subheading { font-size: 26px; }
+    .psection { font-size: 16px; }
+    #hero{
+        justify-content: center;
+        flex-direction: column;
+        padding-right: 0;
+    }
+    #about {
+        align-items: center;
+        gap: 10px;
+        flex-direction: column;
+    }
+    .blog1{
+        align-items: center;
+        padding-left: 0;
+        flex-direction: column;
+        gap: 0;
+    }
+    .blog2{
+        align-items: center;
+        padding-left: 0;
+        flex-direction: column;
+        padding-right: 0;
+    }
+    #gallery{
+        margin-left: 20px;
+        justify-content: center;
+    }
+    .image{
+        width: 100%;
+    }
+  }
+  
